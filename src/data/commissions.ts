@@ -2,6 +2,33 @@ import type { CommissionTier } from '../types'
 
 export const COMMISSION_TIERS: CommissionTier[] = [
   {
+    id: 'chibi-digital',
+    title: 'Chibi',
+    subtitle: 'Estilo fofo e estilizado',
+    priceRows: [
+      {
+        label: 'Cabeça',
+        prices: { BRL: 'R$ 5', USD: 'US$ 1', AOA: '900 Kz' },
+      },
+      {
+        label: 'Busto',
+        prices: { BRL: 'R$ 10', USD: 'US$ 2', AOA: '1.800 Kz' },
+      },
+      {
+        label: 'Corpo inteiro',
+        prices: { BRL: 'R$ 15', USD: 'US$ 3', AOA: '2.700 Kz' },
+      },
+    ],
+    turnaround: '2 a 4 dias',
+    description:
+      'Versão mini e fofa do seu OC ou personagem favorito, ideal para ícones, figurinhas e presentes.',
+    includes: [
+      'Arquivo digital em alta resolução (PNG)',
+      '1 rodada de ajustes no rascunho',
+      'Fundo simples ou transparente',
+    ],
+  },
+  {
     id: 'sketch-digital',
     title: 'Sketch',
     subtitle: 'Rascunho limpo em preto e branco',

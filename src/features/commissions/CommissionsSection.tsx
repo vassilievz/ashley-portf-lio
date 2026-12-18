@@ -137,7 +137,7 @@ export function CommissionsSection({ onSelectCommission }: CommissionsSectionPro
         </div>
       </div>
 
-      <div className="mt-10 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
         {t.commissions.tiers.map((tier) => (
           <CommissionCard
             key={tier.id}

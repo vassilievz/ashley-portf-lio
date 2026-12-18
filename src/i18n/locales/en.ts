@@ -62,6 +62,24 @@ export const en: TranslationDictionary = {
     customNote: 'Pets, book covers, and tarot + art combos are also available upon request.',
     tiers: [
       {
+        id: 'chibi-digital',
+        title: 'Chibi',
+        subtitle: 'Cute mini stylized art',
+        priceRows: [
+          { label: 'Headshot', prices: { BRL: 'R$ 5', USD: 'US$ 1', AOA: '900 Kz' } },
+          { label: 'Bust', prices: { BRL: 'R$ 10', USD: 'US$ 2', AOA: '1.800 Kz' } },
+          { label: 'Full-body', prices: { BRL: 'R$ 15', USD: 'US$ 3', AOA: '2.700 Kz' } },
+        ],
+        turnaround: '2 to 4 days',
+        description:
+          'Cute mini version of your OC or favorite character, great for icons, stickers, and gifts.',
+        includes: [
+          'High-resolution digital file (PNG)',
+          '1 revision round during the sketch stage',
+          'Simple or transparent background',
+        ],
+      },
+      {
         id: 'sketch-digital',
         title: 'Sketch',
         subtitle: 'Clean black-and-white sketch',

@@ -62,6 +62,24 @@ export const es: TranslationDictionary = {
     customNote: 'También hago mascotas, portadas de libros y combos con tarot bajo consulta.',
     tiers: [
       {
+        id: 'chibi-digital',
+        title: 'Chibi',
+        subtitle: 'Estilo tierno y estilizado',
+        priceRows: [
+          { label: 'Cabeza', prices: { BRL: 'R$ 5', USD: 'US$ 1', AOA: '900 Kz' } },
+          { label: 'Busto', prices: { BRL: 'R$ 10', USD: 'US$ 2', AOA: '1.800 Kz' } },
+          { label: 'Cuerpo entero', prices: { BRL: 'R$ 15', USD: 'US$ 3', AOA: '2.700 Kz' } },
+        ],
+        turnaround: '2 a 4 días',
+        description:
+          'Versión mini y tierna de tu OC o personaje favorito, ideal para íconos, stickers y regalos.',
+        includes: [
+          'Archivo digital en alta resolución (PNG)',
+          '1 ronda de ajustes en el boceto',
+          'Fondo simple o transparente',
+        ],
+      },
+      {
         id: 'sketch-digital',
         title: 'Sketch',
         subtitle: 'Boceto limpio en blanco y negro',
