@@ -3,48 +3,84 @@ import type { CommissionTier } from '../types'
 export const COMMISSION_TIERS: CommissionTier[] = [
   {
     id: 'lineart-digital',
-    title: 'Lineart ou busto digital',
-    subtitle: 'Ícone, busto ou rascunho limpo',
-    price: 'R$ 65',
+    title: 'Lineart',
+    subtitle: 'Traço limpo em tons de cinza',
+    priceRows: [
+      {
+        label: 'Busto',
+        prices: { BRL: 'R$ 10', USD: 'US$ 2', AOA: '1.800 Kz' },
+      },
+      {
+        label: 'Meio corpo',
+        prices: { BRL: 'R$ 20', USD: 'US$ 4', AOA: '3.600 Kz' },
+      },
+      {
+        label: 'Corpo inteiro',
+        prices: { BRL: 'R$ 30', USD: 'US$ 6', AOA: '5.400 Kz' },
+      },
+    ],
     turnaround: '3 a 5 dias',
     description:
-      'Ilustração digital de busto com traço limpo, cores base ou sombras leves.',
+      'Ilustração digital com lineart finalizada em preto e branco ou tons neutros de cinza.',
     includes: [
-      'Arquivo digital em alta resolução (PNG e JPEG)',
+      'Arquivo digital em alta resolução (PNG)',
       '1 rodada de ajustes no rascunho',
-      'Fundo simples, colorido ou transparente',
-      'Formato indicado para avatar e presente',
+      'Fundo simples ou transparente',
     ],
   },
   {
-    id: 'ilustracao-completa',
-    title: 'Personagem ou ficha de OC',
-    subtitle: 'Meio corpo, corpo inteiro ou character sheet',
-    price: 'R$ 130',
-    turnaround: '7 a 10 dias',
+    id: 'cores-base',
+    title: 'Cores base',
+    subtitle: 'Lineart com pintura flat colorida',
+    priceRows: [
+      {
+        label: 'Busto',
+        prices: { BRL: 'R$ 25', USD: 'US$ 5', AOA: '4.500 Kz' },
+      },
+      {
+        label: 'Meio corpo',
+        prices: { BRL: 'R$ 45', USD: 'US$ 9', AOA: '8.100 Kz' },
+      },
+      {
+        label: 'Corpo inteiro',
+        prices: { BRL: 'R$ 65', USD: 'US$ 13', AOA: '11.700 Kz' },
+      },
+    ],
+    turnaround: '5 a 8 dias',
     description:
-      'Ilustração digital com pintura completa, iluminação, sombras e elementos decorativos ou layout de ficha.',
+      'Lineart limpa com cores sólidas bem definidas e acabamento vibrante.',
     includes: [
       'Arquivo digital em alta resolução (300 DPI)',
       '2 rodadas de revisão no esboço e nas cores',
-      'Detalhes extras, texturas e fundo estilizado',
-      'Versão wallpaper para celular inclusa',
+      'Fundo simples, colorido ou transparente',
     ],
-    popular: true,
   },
   {
-    id: 'cena-completa',
-    title: 'Cena ilustrada ou casal',
-    subtitle: 'Até 2 personagens com cenário',
-    price: 'R$ 220',
-    turnaround: '12 a 15 dias',
-    description:
-      'Composição digital completa com cenário, iluminação trabalhada e acabamento detalhado.',
-    includes: [
-      'Até 2 personagens com cenário personalizado',
-      '3 rodadas de aprovação durante o processo',
-      'Arquivos digitais em alta resolução prontos para tela ou impressão',
-      'Acompanhamento de etapas por mensagem',
+    id: 'pintura-completa',
+    title: 'Pintura completa',
+    subtitle: 'Renderização com luz, sombra e detalhes',
+    priceRows: [
+      {
+        label: 'Busto',
+        prices: { BRL: 'R$ 45', USD: 'US$ 9', AOA: '8.100 Kz' },
+      },
+      {
+        label: 'Meio corpo',
+        prices: { BRL: 'R$ 70', USD: 'US$ 14', AOA: '12.600 Kz' },
+      },
+      {
+        label: 'Corpo inteiro',
+        prices: { BRL: 'R$ 100', USD: 'US$ 20', AOA: '18.000 Kz' },
+      },
     ],
+    turnaround: '7 a 15 dias',
+    description:
+      'Ilustração digital completa com sombreamento detalhado, iluminação trabalhada e texturas.',
+    includes: [
+      'Arquivo digital em alta resolução (300 DPI)',
+      '3 rodadas de aprovação durante o processo',
+      'Acabamento completo com luz e texturas',
+    ],
+    popular: true,
   },
 ]

@@ -1,6 +1,8 @@
 import { SITE_INFO } from '../../data/navigation'
 import { useI18n } from '../../i18n/I18nContext'
 
+const year = new Date().getFullYear()
+
 export function Footer() {
   const { t } = useI18n()
 
@@ -52,9 +54,21 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-dashed border-blush-300 pt-6 text-xs text-ink-muted">
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-dashed border-blush-300 pt-6 text-center text-xs text-ink-muted sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {t.footer.copyrightPrefix} {SITE_INFO.brandName}.
+            © {year} {t.footer.copyrightPrefix} {SITE_INFO.brandName}.
+          </p>
+          <p lang="pt-BR" className="font-hand text-xl font-semibold text-ink sm:text-2xl">
+            Feito com <span role="img" aria-label="amor" className="text-blush-500">♥</span> para Ashley por{' '}
+            <a
+              href="https://www.instagram.com/vassilievz/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Gabriel no Instagram, @vassilievz"
+              className="text-blush-600 underline decoration-blush-400 decoration-wavy underline-offset-4 hover:text-ink"
+            >
+              Gabriel
+            </a>
           </p>
         </div>
       </div>

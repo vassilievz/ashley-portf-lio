@@ -3,18 +3,23 @@ export interface NavItem {
   href: string
 }
 
+export type CurrencyCode = 'BRL' | 'USD' | 'AOA'
+
+export interface CommissionPriceRow {
+  label: string
+  prices: Record<CurrencyCode, string>
+}
+
 export interface CommissionTier {
   id: string
   title: string
   subtitle: string
-  price: string
+  priceRows: CommissionPriceRow[]
   turnaround: string
   description: string
   includes: string[]
   popular?: boolean
 }
-
-export type CurrencyCode = 'BRL' | 'USD' | 'AOA'
 
 export interface TarotSpread {
   id: string

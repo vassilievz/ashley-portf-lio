@@ -51,9 +51,14 @@ export interface TranslationDictionary {
   commissions: {
     titleBefore: string
     titleHighlight: string
-    fromLabel: string
+    currencySelectorAria: string
     turnaroundPrefix: string
     ctaButton: string
+    extrasTitle: string
+    extraCharacterLabel: string
+    extraCharacterValue: string
+    extraBackgroundLabel: string
+    extraBackgroundValue: string
     customNote: string
     tiers: CommissionTier[]
   }
