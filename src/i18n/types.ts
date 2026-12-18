@@ -1,6 +1,7 @@
 import type {
   BeforeAfterWork,
   CommissionTier,
+  CurrencyCode,
   DailyTarotCard,
   FaqItem,
   NavItem,
@@ -58,7 +59,9 @@ export interface TranslationDictionary {
     extraCharacterLabel: string
     extraCharacterValue: string
     extraBackgroundLabel: string
-    extraBackgroundValue: string
+    extraBackgroundPrices: Record<CurrencyCode, string>
+    extraPhotoBackgroundLabel: string
+    extraPhotoBackgroundPrices: Record<CurrencyCode, string>
     customNote: string
     tiers: CommissionTier[]
   }

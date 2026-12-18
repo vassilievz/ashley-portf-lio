@@ -150,12 +150,12 @@ export function CommissionsSection({ onSelectCommission }: CommissionsSectionPro
         ))}
       </div>
 
-      <div className="mx-auto mt-8 max-w-3xl rounded-2xl border-[1.5px] border-dashed border-blush-300 bg-white px-5 py-4 shadow-[4px_4px_0px_0px_var(--color-blush-200)]">
-        <div className="flex flex-col items-center justify-between gap-3 text-sm sm:flex-row">
+      <div className="mx-auto mt-8 max-w-4xl rounded-2xl border-[1.5px] border-dashed border-blush-300 bg-white px-5 py-4 shadow-[4px_4px_0px_0px_var(--color-blush-200)]">
+        <div className="flex flex-col items-center justify-between gap-3 text-sm lg:flex-row">
           <span className="font-serif text-xl font-semibold text-ink">
             {t.commissions.extrasTitle}
           </span>
-          <div className="flex flex-wrap items-center justify-center gap-3 text-ink-soft">
+          <div className="flex flex-wrap items-center justify-center gap-2.5 text-ink-soft">
             <span className="rounded-xl bg-blush-50 px-3 py-1.5">
               <strong className="font-semibold text-ink">
                 {t.commissions.extraCharacterLabel}:
@@ -166,7 +166,13 @@ export function CommissionsSection({ onSelectCommission }: CommissionsSectionPro
               <strong className="font-semibold text-ink">
                 {t.commissions.extraBackgroundLabel}:
               </strong>{' '}
-              {t.commissions.extraBackgroundValue}
+              {t.commissions.extraBackgroundPrices[currency]}
+            </span>
+            <span className="rounded-xl bg-blush-50 px-3 py-1.5">
+              <strong className="font-semibold text-ink">
+                {t.commissions.extraPhotoBackgroundLabel}:
+              </strong>{' '}
+              {t.commissions.extraPhotoBackgroundPrices[currency]}
             </span>
           </div>
         </div>

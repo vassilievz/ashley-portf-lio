@@ -2,26 +2,26 @@ import type { CommissionTier } from '../types'
 
 export const COMMISSION_TIERS: CommissionTier[] = [
   {
-    id: 'lineart-digital',
-    title: 'Lineart',
-    subtitle: 'Traço limpo em tons de cinza',
+    id: 'sketch-digital',
+    title: 'Sketch',
+    subtitle: 'Rascunho limpo em preto e branco',
     priceRows: [
       {
-        label: 'Busto',
-        prices: { BRL: 'R$ 10', USD: 'US$ 2', AOA: '1.800 Kz' },
+        label: 'Busto / Icon',
+        prices: { BRL: 'R$ 15', USD: 'US$ 3', AOA: '2.700 Kz' },
       },
       {
         label: 'Meio corpo',
-        prices: { BRL: 'R$ 20', USD: 'US$ 4', AOA: '3.600 Kz' },
+        prices: { BRL: 'R$ 30', USD: 'US$ 6', AOA: '5.400 Kz' },
       },
       {
         label: 'Corpo inteiro',
-        prices: { BRL: 'R$ 30', USD: 'US$ 6', AOA: '5.400 Kz' },
+        prices: { BRL: 'R$ 45', USD: 'US$ 9', AOA: '8.100 Kz' },
       },
     ],
     turnaround: '3 a 5 dias',
     description:
-      'Ilustração digital com lineart finalizada em preto e branco ou tons neutros de cinza.',
+      'Rascunho digital limpo e expressivo, ótimo para ícones, personagens e ideias rápidas.',
     includes: [
       'Arquivo digital em alta resolução (PNG)',
       '1 rodada de ajustes no rascunho',
@@ -29,26 +29,26 @@ export const COMMISSION_TIERS: CommissionTier[] = [
     ],
   },
   {
-    id: 'cores-base',
-    title: 'Cores base',
-    subtitle: 'Lineart com pintura flat colorida',
+    id: 'lineart-cores-planas',
+    title: 'Lineart e cores planas',
+    subtitle: 'Traço finalizado com pintura flat',
     priceRows: [
       {
-        label: 'Busto',
+        label: 'Busto / Icon',
         prices: { BRL: 'R$ 25', USD: 'US$ 5', AOA: '4.500 Kz' },
       },
       {
         label: 'Meio corpo',
-        prices: { BRL: 'R$ 45', USD: 'US$ 9', AOA: '8.100 Kz' },
+        prices: { BRL: 'R$ 40', USD: 'US$ 8', AOA: '7.200 Kz' },
       },
       {
         label: 'Corpo inteiro',
-        prices: { BRL: 'R$ 65', USD: 'US$ 13', AOA: '11.700 Kz' },
+        prices: { BRL: 'R$ 60', USD: 'US$ 12', AOA: '10.800 Kz' },
       },
     ],
     turnaround: '5 a 8 dias',
     description:
-      'Lineart limpa com cores sólidas bem definidas e acabamento vibrante.',
+      'Lineart bem definida com cores sólidas vibrantes e acabamento limpo.',
     includes: [
       'Arquivo digital em alta resolução (300 DPI)',
       '2 rodadas de revisão no esboço e nas cores',
@@ -56,30 +56,30 @@ export const COMMISSION_TIERS: CommissionTier[] = [
     ],
   },
   {
-    id: 'pintura-completa',
-    title: 'Pintura completa',
-    subtitle: 'Renderização com luz, sombra e detalhes',
+    id: 'line-colorida',
+    title: 'Line colorida',
+    subtitle: 'Lineart colorida + sombras simples',
     priceRows: [
       {
-        label: 'Busto',
-        prices: { BRL: 'R$ 45', USD: 'US$ 9', AOA: '8.100 Kz' },
+        label: 'Busto / Icon',
+        prices: { BRL: 'R$ 30', USD: 'US$ 6', AOA: '5.400 Kz' },
       },
       {
         label: 'Meio corpo',
-        prices: { BRL: 'R$ 70', USD: 'US$ 14', AOA: '12.600 Kz' },
+        prices: { BRL: 'R$ 50', USD: 'US$ 10', AOA: '9.000 Kz' },
       },
       {
         label: 'Corpo inteiro',
-        prices: { BRL: 'R$ 100', USD: 'US$ 20', AOA: '18.000 Kz' },
+        prices: { BRL: 'R$ 80', USD: 'US$ 16', AOA: '14.400 Kz' },
       },
     ],
-    turnaround: '7 a 15 dias',
+    turnaround: '7 a 12 dias',
     description:
-      'Ilustração digital completa com sombreamento detalhado, iluminação trabalhada e texturas.',
+      'Lineart colorida harmonizada com a paleta, sombras simples e acabamento caprichado.',
     includes: [
       'Arquivo digital em alta resolução (300 DPI)',
       '3 rodadas de aprovação durante o processo',
-      'Acabamento completo com luz e texturas',
+      'Lineart colorida com sombreamento suave',
     ],
     popular: true,
   },
